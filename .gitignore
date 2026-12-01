@@ -1,0 +1,8 @@
+dist
+node_modules
+# Keys never enter this public repo (Dusan, 1. 12.), not even by accident.
+.env
+.env.*
+.npmrc
+*.pem
+*.key
