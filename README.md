@@ -56,4 +56,5 @@ Tested with self-hosted n8n 2.49.8. It uses no runtime dependencies.
 
 ## Version history
 
+- 0.1.1: same node; releases go through npm trusted publishing with provenance.
 - 0.1.0: first version: Send and Send Chat Turn.
