@@ -38,7 +38,7 @@ export class Alalvera implements INodeType {
 		group: ['output'],
 		version: [1],
 		subtitle: '={{ $parameter["operation"] === "sendChatTurn" ? "Send chat turn" : "Send conversation" }}',
-		description: 'Send your AI chatbot\'s conversations to Alalvera, which checks what the bot told customers',
+		description: 'Send your AI chatbot\'s conversations to Alalvera for continuous, independent oversight of what it tells customers',
 		defaults: {
 			name: 'Alalvera',
 		},

@@ -1,7 +1,7 @@
 {
   "name": "n8n-nodes-alalvera",
-  "version": "0.1.1",
-  "description": "Send your AI chatbot's conversations to Alalvera, which checks what the bot told customers against your store's rules.",
+  "version": "0.1.2",
+  "description": "Continuous, independent oversight of your AI chatbot: send its conversations to Alalvera, which audits what the bot tells customers against your store's rules.",
   "license": "MIT",
   "homepage": "https://alalvera.net/integrations/n8n",
   "keywords": [

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2
+
+No change to how the node works. Its descriptions now say what Alalvera is for:
+continuous, independent oversight of what your AI chatbot tells customers.
+
 ## 0.1.1
 
 No change to the node itself. Releases now go through npm trusted publishing:

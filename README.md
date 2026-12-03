@@ -1,6 +1,6 @@
 # n8n-nodes-alalvera
 
-This is an n8n community node. It sends your AI chatbot's conversations to [Alalvera](https://alalvera.net), which checks what the bot told your customers against your store's own rules and reports only the errors it can prove, with their evidence.
+This is an n8n community node. It sends your AI chatbot's conversations to [Alalvera](https://alalvera.net) for continuous, independent oversight of what the bot tells your customers. Alalvera audits each conversation against your store's own rules, keeps a record of every audit, and reports only the errors it can prove, with their evidence.
 
 [Installation](#installation) · [Operations](#operations) · [Credentials](#credentials) · [Usage](#usage) · [What is sent](#what-is-sent) · [Compatibility](#compatibility) · [Resources](#resources)
 
@@ -56,5 +56,6 @@ Tested with self-hosted n8n 2.49.8. It uses no runtime dependencies.
 
 ## Version history
 
+- 0.1.2: same node; its descriptions say what Alalvera is for: continuous, independent oversight.
 - 0.1.1: same node; releases go through npm trusted publishing with provenance.
 - 0.1.0: first version: Send and Send Chat Turn.
